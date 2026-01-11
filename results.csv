@@ -1,0 +1,61 @@
+Story ID,Prediction,Rationale
+95,0,Contradiction detected. High perplexity (6.47) at: '...ant to denounce him ...'
+136,0,Contradiction detected. High perplexity (6.33) at: '... chapters out by sec...'
+59,1,Consistent with narrative state.
+60,1,Consistent with narrative state.
+124,0,Contradiction detected. High perplexity (6.40) at: '... noticed young Cader...'
+111,0,Contradiction detected. High perplexity (6.46) at: '...Though bodil...'
+135,0,Contradiction detected. High perplexity (6.36) at: '...led 1796 coup landed...'
+27,1,Consistent with narrative state.
+110,1,Consistent with narrative state.
+42,1,Consistent with narrative state.
+56,1,Consistent with narrative state.
+80,0,Contradiction detected. High perplexity (6.65) at: '... pinned a sounder of...'
+28,1,Consistent with narrative state.
+101,0,"Contradiction detected. High perplexity (6.29) at: '... cell, speaking in c...'"
+91,0,Contradiction detected. High perplexity (6.37) at: '...sed the assassinatio...'
+24,1,Consistent with narrative state.
+119,0,Contradiction detected. High perplexity (6.34) at: '...erranean Routes” int...'
+93,0,Contradiction detected. High perplexity (6.39) at: '...sed the “Southern Ar...'
+72,1,Consistent with narrative state.
+16,1,Consistent with narrative state.
+30,0,Contradiction detected. High perplexity (6.64) at: '...er and personally cu...'
+97,0,Contradiction detected. High perplexity (6.30) at: '...tly (Book II of the ...'
+22,1,Consistent with narrative state.
+53,1,Consistent with narrative state.
+58,1,Consistent with narrative state.
+81,1,Consistent with narrative state.
+47,1,Consistent with narrative state.
+7,1,Consistent with narrative state.
+121,0,Contradiction detected. High perplexity (6.31) at: '...the young sailor....'
+129,0,Contradiction detected. High perplexity (6.33) at: '...rship without proper...'
+51,1,Consistent with narrative state.
+127,1,Consistent with narrative state.
+133,0,Contradiction detected. High perplexity (6.29) at: '...d reason could be fu...'
+52,1,Consistent with narrative state.
+114,1,Consistent with narrative state.
+2,0,Contradiction detected. High perplexity (6.62) at: '...et the episode let h...'
+33,1,Consistent with narrative state.
+15,1,Consistent with narrative state.
+82,0,Contradiction detected. High perplexity (6.62) at: '...s of imprisonment; o...'
+37,0,Contradiction detected. High perplexity (6.29) at: '...ing of “conquering t...'
+3,1,Consistent with narrative state.
+103,1,Consistent with narrative state.
+94,1,Consistent with narrative state.
+85,0,Contradiction detected. High perplexity (6.64) at: '...oreigners sought the...'
+21,1,Consistent with narrative state.
+49,0,Contradiction detected. High perplexity (6.62) at: '... he lived solo in th...'
+140,0,Contradiction detected. High perplexity (6.37) at: '...ed him through the l...'
+64,1,Consistent with narrative state.
+131,0,"Contradiction detected. High perplexity (6.38) at: '...se, he devoured the ...'"
+61,1,Consistent with narrative state.
+86,1,Consistent with narrative state.
+38,0,Contradiction detected. High perplexity (6.29) at: '...His quick temp...'
+132,1,Consistent with narrative state.
+77,1,Consistent with narrative state.
+70,1,Consistent with narrative state.
+115,0,Contradiction detected. High perplexity (6.36) at: '...aid the groundwork f...'
+78,0,Contradiction detected. High perplexity (6.55) at: '...orgot the sound of f...'
+87,1,Consistent with narrative state.
+75,1,Consistent with narrative state.
+44,1,Consistent with narrative state.
